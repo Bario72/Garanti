@@ -174,6 +174,27 @@ body {
   }
   .step h4 { @apply text-[14px] font-bold md:text-[15px]; }
   .step p { @apply mt-0.5 text-[13px] leading-[1.55] md:text-[14px]; color: var(--muted); }
+  .step-body { @apply min-w-0 flex-1; }
+  .step-body.has-img { @apply flex flex-col gap-3 md:flex-row md:items-start md:justify-between md:gap-6; }
+  .step-img {
+    @apply block h-auto w-full rounded-xl border object-cover md:w-[240px] md:flex-none;
+    aspect-ratio: 4 / 3;
+    border-color: var(--line);
+    background: var(--blue-faint);
+  }
+
+  /* ---------- Para iade garantisi rozeti ---------- */
+  .guarantee {
+    @apply mt-5 inline-flex items-center gap-2 rounded-xl border-2 px-3.5 py-2.5 md:mt-6 md:gap-2.5 md:px-4 md:py-3;
+    font-family: var(--font-display), system-ui, sans-serif;
+    @apply text-[16.5px] font-extrabold leading-tight md:text-[21px];
+    letter-spacing: -0.1px;
+    color: #d92d2d;
+    border-color: #d92d2d;
+    background: #fff4f3;
+    box-shadow: 0 6px 18px -10px rgba(217, 45, 45, 0.55);
+  }
+  .guarantee svg { @apply flex-none md:h-[26px] md:w-[26px]; }
 
   /* ---------- SSS ---------- */
   .faq { @apply mt-4 flex flex-col gap-2.5; }

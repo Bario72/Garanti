@@ -36,11 +36,30 @@ export default function KoltukYikamaPage() {
         <Reveal>
           <Steps
             items={[
-              { title: "Kumaş ve leke incelemesi", text: "Kumaş türü belirlenir, lekeler ve yıpranma incelenir." },
-              { title: "Toz alma", text: "Yüzey ve derz aralarındaki toz vakumla alınır." },
-              { title: "Uygun ürünle uygulama", text: "Kumaşa uygun temizlik ürünü seçilir ve uygulanır." },
-              { title: "Derin temizlik ve durulama", text: "Kir ve kalıntılar derinlemesine temizlenir." },
-              { title: "Kurutma ve son kontrol", text: "Koltuk kullanıma hazır hâle getirilir." },
+              {
+                title: "Kumaş ve leke incelemesi",
+                text: "Kumaş türü belirlenir, lekeler ve yıpranma incelenir.",
+                img: "/img/surec/koltuk-1-kumas-leke-inceleme.jpg",
+                alt: "Koltuk kumaşındaki lekenin incelenip ön işlem yapılması",
+              },
+              {
+                title: "Uygun ürünle uygulama",
+                text: "Kumaşa uygun temizlik ürünü seçilir ve uygulanır.",
+                img: "/img/surec/koltuk-2-urun-uygulama.jpg",
+                alt: "Koltuğa kumaşa uygun temizlik ürününün uygulanması",
+              },
+              {
+                title: "Derin temizlik ve durulama",
+                text: "Kir ve kalıntılar derinlemesine temizlenir.",
+                img: "/img/surec/koltuk-3-derin-temizlik.jpg",
+                alt: "Koltuğun döner fırçayla derinlemesine temizlenmesi",
+              },
+              {
+                title: "Kurutma ve son kontrol",
+                text: "Koltuk kullanıma hazır hâle getirilir.",
+                img: "/img/surec/koltuk-4-kurutma-son-kontrol.jpg",
+                alt: "Koltuktaki nemin vakumla çekilmesi ve son kontrol",
+              },
             ]}
           />
         </Reveal>

@@ -24,15 +24,15 @@ export const MAPS_EMBED_URL =
 
 /** Üst hikâye navigasyonu (Hakkımızda ve İletişim footer'dan ve butonlardan erişilir). */
 export const NAV_ITEMS = [
-  { href: "/", img: "/img/anasayfa.jpg", label: "Anasayfa", alt: "Garanti Temizlik anasayfa" },
+  { href: "/", img: "/img/nav-garanti-temizlik.jpg", label: "Garanti Temizlik", alt: "Garanti Temizlik anasayfa" },
   { href: "/hali-yikama", img: "/img/hali.jpg", label: "Halı Yıkama", alt: "Halı yıkama" },
   { href: "/koltuk-yikama", img: "/img/koltuk.jpg", label: "Koltuk Yıkama", alt: "Koltuk yıkama" },
-  { href: "/diger-hizmetler", img: "/img/diger.jpg", label: "Diğer Hizmetler", alt: "Diğer hizmetler" },
+  { href: "/diger-hizmetler", img: "/img/nav-diger-hizmetler.jpg", label: "Diğer Hizmetler", alt: "Diğer hizmetler" },
 ] as const;
 
 /** Sitedeki tüm sayfalar — footer ve sitemap bunları kullanır. */
 export const ALL_PAGES = [
-  { href: "/", label: "Anasayfa" },
+  { href: "/", label: "Garanti Temizlik" },
   { href: "/hali-yikama", label: "Halı Yıkama" },
   { href: "/koltuk-yikama", label: "Koltuk Yıkama" },
   { href: "/diger-hizmetler", label: "Diğer Hizmetler" },

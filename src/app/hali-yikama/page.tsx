@@ -36,11 +36,30 @@ export default function HaliYikamaPage() {
         <Reveal>
           <Steps
             items={[
-              { title: "Ön inceleme", text: "Halının türü, dokusu ve leke durumu incelenir." },
-              { title: "Toz alma", text: "Yıkama öncesi halının tozu derinlemesine alınır." },
-              { title: "Leke ön işlemi", text: "İnatçı lekelere türüne uygun ön işlem uygulanır." },
-              { title: "Yıkama ve durulama", text: "Halı, dokusuna uygun şekilde yıkanır ve durulanır." },
-              { title: "Kurutma ve son kontrol", text: "Halı kurutulur, son kontrol sonrası teslime hazırlanır." },
+              {
+                title: "Ön inceleme ve leke işlemi",
+                text: "Halının türü, dokusu ve leke durumu incelenir; inatçı lekelere türüne uygun ön işlem uygulanır.",
+                img: "/img/surec/hali-1-on-inceleme-leke.jpg",
+                alt: "Halı üzerindeki lekelere ön işlem uygulanması",
+              },
+              {
+                title: "Yıkama",
+                text: "Halı, dokusuna uygun şekilde yıkanır.",
+                img: "/img/surec/hali-2-yikama.jpg",
+                alt: "Halının yıkama makinesinde yıkanması",
+              },
+              {
+                title: "Durulama",
+                text: "Halıda deterjan ve kir kalıntısı kalmaması için bol suyla durulanır.",
+                img: "/img/surec/hali-3-durulama.jpg",
+                alt: "Yıkanan halının suyla durulanması",
+              },
+              {
+                title: "Kurutma",
+                text: "Halı kurutulur, son kontrol sonrası teslime hazırlanır.",
+                img: "/img/surec/hali-4-kurutma.jpg",
+                alt: "Yıkanan halının kurutma askısına asılması",
+              },
             ]}
           />
         </Reveal>

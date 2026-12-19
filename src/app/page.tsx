@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CtaButtons from "@/components/CtaButtons";
+import GuaranteeBadge from "@/components/GuaranteeBadge";
 import MapCard from "@/components/MapCard";
 import Reveal from "@/components/Reveal";
 import Steps from "@/components/Steps";
@@ -29,6 +30,7 @@ export default function HomePage() {
             Garanti Temizlik, Batman Merkez&apos;de halı ve koltuk yıkama hizmeti verir. Tek
             dokunuşla bize ulaşın.
           </p>
+          <GuaranteeBadge />
           <CtaButtons />
           <p className="mt-4 text-[12px] tracking-[0.3px] text-muted">{SITE.addressShort}</p>
         </div>
