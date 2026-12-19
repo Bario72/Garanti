@@ -4,7 +4,7 @@ Batman'da halı ve koltuk yıkama hizmeti veren **Garanti Temizlik** için Next.
 
 ## Gereksinimler
 
-- Node.js 18.18 veya üzeri (öneri: 20 LTS) — https://nodejs.org
+- Node.js 20.9 veya üzeri (öneri: 20 LTS ya da 22 LTS) — https://nodejs.org
 - npm (Node ile birlikte gelir)
 
 ## Kurulum
